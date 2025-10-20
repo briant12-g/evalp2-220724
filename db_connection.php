@@ -4,7 +4,7 @@
 $servername = "localhost";
 $username = "root"; // TU USUARIO DE MYSQL
 $password = "";     // TU CONTRASEÑA DE MYSQL (vacío en XAMPP/WAMP por defecto)
-$dbname = "clinica_db";
+$dbname = "app_db";
 
 // Crear conexión
 $conn = new mysqli($servername, $username, $password, $dbname);
